@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_clear"
+        android:title="@string/menu_clear"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_block_ui"
+        android:title="@string/menu_block_ui"
+        app:showAsAction="never" />
+    <!-- Extension challenges -->
+    <item
+        android:id="@+id/action_workload"
+        android:title="@string/menu_workload"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_post_value"
+        android:title="@string/menu_post_value"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_cpu_task"
+        android:title="@string/menu_cpu_task"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_about"
+        android:title="@string/menu_about"
+        app:showAsAction="never" />
+</menu>
