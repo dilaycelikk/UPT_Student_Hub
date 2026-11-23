@@ -1,0 +1,9 @@
+<resources>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_s">8dp</dimen>
+    <dimen name="spacing_m">16dp</dimen>
+    <dimen name="spacing_l">24dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="icon_size">40dp</dimen>
+    <dimen name="icon_small">32dp</dimen>
+</resources>

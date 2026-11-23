@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Week 7: Internet access (normal permission, granted at install) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Week 7: read the network state (ConnectivityManager / NetworkCallback) -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.UPTStudentHub">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".TimetableActivity"
+            android:exported="false"
+            android:label="@string/timetable_label"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- Week 7: new screen, child of MainActivity (Up navigation) -->
+        <activity
+            android:name=".WeatherActivity"
+            android:exported="false"
+            android:label="@string/weather_label"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- Module 3 (Explorer): list, detail, settings, compare -->
+        <activity
+            android:name=".ExplorerActivity"
+            android:exported="false"
+            android:label="@string/explorer_label"
+            android:launchMode="singleTop"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".DetailActivity"
+            android:exported="false"
+            android:label="@string/detail_label"
+            android:parentActivityName=".ExplorerActivity" />
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:label="@string/settings_label"
+            android:parentActivityName=".ExplorerActivity" />
+
+        <activity
+            android:name=".CompareActivity"
+            android:exported="false"
+            android:label="@string/compare_label"
+            android:parentActivityName=".ExplorerActivity" />
+    </application>
+
+</manifest>

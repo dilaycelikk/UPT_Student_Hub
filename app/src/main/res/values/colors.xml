@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="upt_navy">#12305A</color>
+    <color name="upt_light">#BBD6F0</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Module 3 -->
+    <color name="rain_highlight">#FFE0B2</color>
+    <color name="rain_alert">#1E88E5</color>
+    <color name="selected_row">#3364B5F6</color>
+    <color name="battery_warn">#FFB300</color>
+    <color name="wx_sun">#F9A825</color>
+    <color name="wx_cloud">#78909C</color>
+    <color name="wx_rain">#1E88E5</color>
+    <color name="wx_snow">#4DD0E1</color>
+    <color name="wx_storm">#6A1B9A</color>
+    <color name="wx_fog">#90A4AE</color>
+    <color name="wx_unknown">#9E9E9E</color>
+    <color name="favorite_gold">#FFB300</color>
+</resources>
