@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Week 5: LayoutAnimation - each list row enters with a small delay after the previous one -->
+<layoutAnimation xmlns:android="http://schemas.android.com/apk/res/android"
+    android:animation="@anim/item_enter"
+    android:animationOrder="normal"
+    android:delay="15%" />

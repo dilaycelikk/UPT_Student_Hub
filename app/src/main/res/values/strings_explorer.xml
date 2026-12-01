@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Module 3 "Explorer" (variant V1: weekly forecast). Android merges all values files. -->
+<resources>
+    <!-- MainActivity -->
+    <string name="btn_open_explorer">Explorer</string>
+
+    <!-- ExplorerActivity -->
+    <string name="explorer_label">Weekly forecast</string>
+    <string name="explorer_title">Hi %1$s — weekly forecast</string>
+    <string name="explorer_location">Location: %1$s</string>
+    <string name="explorer_status_idle">Tap Refresh to load the forecast</string>
+    <string name="explorer_status_loading">Loading forecast for %1$s…</string>
+    <string name="explorer_status_success">Updated at %1$s · %2$d days</string>
+    <string name="explorer_status_empty">The server returned no forecast days.</string>
+    <string name="explorer_status_cancelled">Request cancelled. Previous data kept.</string>
+    <string name="banner_battery_low">Low battery — automatic refresh paused</string>
+    <string name="toast_battery_low">Battery low: periodic refresh suspended</string>
+    <string name="toast_battery_ok">Battery OK: periodic refresh resumed</string>
+
+    <!-- List rows -->
+    <string name="row_temps">Max %1$s · Min %2$s</string>
+    <string name="row_rain">Rain: %1$s</string>
+    <string name="rain_pct">%1$d%%</string>
+    <string name="value_unknown">--</string>
+    <string name="temp_celsius">%1$.0f °C</string>
+    <string name="temp_fahrenheit">%1$.0f °F</string>
+    <string name="cd_weather_icon">Weather icon</string>
+    <string name="cd_favorite">Favorite</string>
+
+    <!-- Menu -->
+    <string name="menu_location">Location</string>
+    <string name="menu_porto">Porto</string>
+    <string name="menu_lisboa">Lisboa</string>
+    <string name="menu_faro">Faro</string>
+    <string name="menu_compare">Compare</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_http_error">Simulate HTTP error (debug)</string>
+    <string name="menu_simulate_failure">Simulate failure at Faro (debug)</string>
+
+    <!-- DetailActivity / detail panel -->
+    <string name="detail_label">Day detail</string>
+    <string name="detail_title">%1$s — %2$s</string>
+    <string name="detail_summary">Max %1$s · Min %2$s · Rain %3$s</string>
+    <string name="btn_mark_favorite">Mark as favorite</string>
+    <string name="btn_unmark_favorite">Remove favorite</string>
+    <string name="detail_select_hint">Select a day to see the hourly forecast</string>
+    <string name="detail_loading">Loading hourly forecast…</string>
+    <string name="detail_ready">Hourly forecast (rain of %1$d%% or more is highlighted)</string>
+    <string name="detail_empty">No hourly data for this day.</string>
+    <string name="hour_row">%1$s · %2$s · Rain %3$s</string>
+    <string name="toast_fav_added">Added to favorites</string>
+    <string name="toast_fav_removed">Removed from favorites</string>
+    <string name="dialog_remove_title">Remove favorite</string>
+    <string name="dialog_remove_message">Do you want to remove this day from your favorites?</string>
+    <string name="dialog_remove_yes">Remove</string>
+    <string name="dialog_keep">Keep</string>
+
+    <!-- SettingsActivity -->
+    <string name="settings_label">Settings</string>
+    <string name="settings_unit">Temperature unit</string>
+    <string name="unit_celsius">Celsius (°C)</string>
+    <string name="unit_fahrenheit">Fahrenheit (°F)</string>
+    <string name="settings_days">Number of days</string>
+    <string name="days_3">3 days</string>
+    <string name="days_5">5 days</string>
+    <string name="days_7">7 days</string>
+    <string name="settings_threshold_hint">Rain threshold (0–100 %)</string>
+    <string name="settings_auto_refresh">Refresh periodically</string>
+    <string name="settings_interval_hint">Interval (10–3600 seconds)</string>
+    <string name="btn_save">Save</string>
+    <string name="err_threshold">Enter a whole number from 0 to 100</string>
+    <string name="err_interval">Enter a whole number from 10 to 3600</string>
+
+    <!-- CompareActivity -->
+    <string name="compare_label">Compare cities</string>
+    <string name="compare_status_idle">Tap Refresh to compare the three cities</string>
+    <string name="compare_status_loading">Loading three forecasts in parallel…</string>
+    <string name="compare_status_done">Today · updated at %1$s</string>
+    <string name="compare_all_failed">All three requests failed.</string>
+</resources>
