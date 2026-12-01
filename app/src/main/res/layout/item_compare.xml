@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/spacing_xs"
+    android:layout_weight="1"
+    android:background="@color/upt_light"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_s">
+
+    <TextView
+        android:id="@+id/tvCmpName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textAppearance="?attr/textAppearanceTitleMedium"
+        android:textColor="@color/upt_navy" />
+
+    <ImageView
+        android:id="@+id/ivCmpIcon"
+        android:layout_width="@dimen/icon_size"
+        android:layout_height="@dimen/icon_size"
+        android:layout_marginTop="@dimen/spacing_s"
+        android:contentDescription="@string/cd_weather_icon" />
+
+    <TextView
+        android:id="@+id/tvCmpMax"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_s"
+        android:gravity="center"
+        android:textColor="@color/upt_navy" />
+
+    <TextView
+        android:id="@+id/tvCmpMin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="@color/upt_navy" />
+
+    <TextView
+        android:id="@+id/tvCmpRain"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="@color/upt_navy" />
+
+    <TextView
+        android:id="@+id/tvCmpError"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="@color/upt_navy"
+        android:visibility="gone" />
+</LinearLayout>
