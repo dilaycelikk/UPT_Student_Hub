@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_refresh"
+        android:title="@string/menu_refresh"
+        app:showAsAction="ifRoom" />
+    <!-- Choice of location: checkable items in a single-choice group -->
+    <item
+        android:id="@+id/action_location"
+        android:title="@string/menu_location"
+        app:showAsAction="never">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/loc_porto"
+                    android:checked="true"
+                    android:title="@string/menu_porto" />
+                <item
+                    android:id="@+id/loc_lisboa"
+                    android:title="@string/menu_lisboa" />
+                <item
+                    android:id="@+id/loc_faro"
+                    android:title="@string/menu_faro" />
+            </group>
+        </menu>
+    </item>
+    <item
+        android:id="@+id/action_compare"
+        android:title="@string/menu_compare"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_settings"
+        android:title="@string/menu_settings"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_http_error"
+        android:title="@string/menu_http_error"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_about"
+        android:title="@string/menu_about"
+        app:showAsAction="never" />
+</menu>
